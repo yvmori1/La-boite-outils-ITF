@@ -45,6 +45,7 @@ de hook `pre-commit` ou d'étape d'intégration continue.
 | [generer-manuel.py](generer-manuel.py) | Hors service : assemblait l'ancien manuel d'un seul tenant |
 | [generer-journal.py](generer-journal.py) | Écrit le journal des modifications (`CHANGELOG.md` et `docs/a-propos/journal.md`) d'après les PR fusionnées sur GitHub ; lancé à chaque publication, demande le réseau |
 | [formater-markdown.py](formater-markdown.py) | Met les listes en forme pour qu'elles s'affichent pareil sur GitHub et sur le site |
+| [formulaires-examen/generer.js](formulaires-examen/generer.js) | Écrit les formulaires d'examen de grade (un HTML autonome par grade) dans `docs/9-progression/formulaires-examen/` ; demande Node.js |
 
 ### maintenir.py
 
@@ -210,3 +211,18 @@ python3 scripts/telechargements.py
 Les visites, les clics sur les liens du zip et les installations de
 l'application sont comptés à part, par GoatCounter
 (<https://hosinsul.goatcounter.com>, voir `docs/assets/statistiques.js`).
+
+### formulaires-examen/ — formulaires d'examen de grade
+
+Contenu des feuilles d'évaluation Taekwon-Do ITF Québec (programmes adulte et
+enfant) transcrit dans `data-adultes.js` et `data-enfants.js` ; `formulaire.js`
+et `gabarit.css` font le rendu, la sauvegarde sur l'appareil et l'impression.
+Pour corriger un intitulé, modifier les données puis régénérer :
+
+```sh
+node scripts/formulaires-examen/generer.js
+```
+
+Une section `"REF:adulte/7/1"` reprend la section n° 1 (comptée depuis 0) du
+formulaire adulte du 7e gup : les feuilles enfant identiques aux feuilles adulte
+ne sont écrites qu'une fois.
