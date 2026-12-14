@@ -3,7 +3,7 @@
 Ce manuel réunit la théorie du Taekwon-Do ITF en un seul parcours, et chaque partie est suivie des fiches qui
 la mettent en pratique. On y trouve la doctrine et l'histoire de l'art, les principes physiques qui font la puissance, la grammaire qui permet de nommer et de comprendre chaque technique, les positions qui les portent, le répertoire technique, les formes, le combat et l'autodéfense, la progression par grade, puis quatre annexes de consultation.
 
-L'ordre est celui de l'apprentissage : ce qu'est l'art avant les techniques, les principes de puissance avant la grammaire qui les nomme, la grammaire avant les positions et le répertoire dont elle donne la clé de lecture, enfin les formes, le combat et l'autodéfense en application. Le bouton « Suivant », en bas de chaque page, suit cet ordre : un chapitre, puis le suivant, puis les fiches de la partie.
+L'ordre est celui de l'apprentissage : ce qu'est l'art avant les techniques, les principes de puissance avant la grammaire qui les nomme, la grammaire avant les positions et le répertoire dont elle donne la clé de lecture, enfin les formes, le combat et l'autodéfense en application. Le bouton « Suivant », en bas de chaque page, suit cet ordre : un chapitre, puis le suivant, puis les fiches de la partie (dans la partie V, les fiches des techniques de bras suivent le chapitre 18, celles des coups de pied le chapitre 19).
 
 Chaque notion n'apparaît qu'une fois : le crédo, les principes de position, les modificateurs de nomenclature, les déplacements, les verbes d'action et le vocabulaire du dojang sont traités à un seul endroit, et les renvois indiquent lequel.
 
@@ -37,8 +37,9 @@ Chaque notion n'apparaît qu'une fois : le crédo, les principes de position, le
 * **[Partie V — Le répertoire technique](5-repertoire-technique/README.md)**
     * [17. Les déplacements (Dolgi)](5-repertoire-technique/17-les-deplacements-dolgi.md)
     * [18. Les techniques de bras](5-repertoire-technique/18-les-techniques-de-bras.md)
+    * Pour pratiquer : [frappes du bras](5-repertoire-technique/jirugi/README.md), [blocages](5-repertoire-technique/makgi/README.md)
     * [19. Les techniques de jambes](5-repertoire-technique/19-les-techniques-de-jambes.md)
-    * Pour pratiquer : [frappes de la main](5-repertoire-technique/jirugi/README.md), [blocages](5-repertoire-technique/makgi/README.md), [coups de pied](5-repertoire-technique/chagi/README.md), [techniques combinées](5-repertoire-technique/combinees/README.md)
+    * Pour pratiquer : [coups de pied](5-repertoire-technique/chagi/README.md), [techniques combinées](5-repertoire-technique/combinees/README.md)
     * Se tester : [révision de la partie V](5-repertoire-technique/revision.md)
 * **[Partie VI — Les formes (Tul)](6-formes/README.md)**
     * [20. La forme comme héritage](6-formes/20-la-forme-comme-heritage.md)
@@ -60,8 +61,7 @@ Chaque notion n'apparaît qu'une fois : le crédo, les principes de position, le
     * [Exigences par grade](7-combat/progression.md)
     * [Règlement et arbitrage](7-combat/arbitrage.md)
     * Se tester : [révision de la partie VII](7-combat/revision.md)
-* **[Partie VIII — L'autodéfense (Hosinsul)](8-autodefense/README.md)**
-    * [L'autodéfense (Hosinsul)](8-autodefense/autodefense.md)
+* **[Partie VIII — L'autodéfense (Hosinsul)](8-autodefense/autodefense.md)**
     * [Le programme par grade](8-autodefense/README.md)
         * [27. Ceinture blanche — dégagements sur saisies](8-autodefense/27-ceinture-blanche-degagements-sur-saisies.md)
         * [28. Ceinture blanche I — défenses sur poussées](8-autodefense/28-ceinture-blanche-i-defenses-sur-poussees.md)
@@ -84,5 +84,21 @@ Chaque notion n'apparaît qu'une fois : le crédo, les principes de position, le
     * [C. Blocages (Makgi)](annexes/a-lexique/c-blocages-makgi.md)
     * [D. Frappes et attaques (Jirugi / Taerigi / Tulgi)](annexes/a-lexique/d-frappes-et-attaques-jirugi-taerigi-tulgi.md)
 * **[Annexe B — Glossaire coréen-français](annexes/b-glossaire/README.md)**
+    * [L'art et ses valeurs](annexes/b-glossaire/01-l-art-et-ses-valeurs.md)
+    * [Au dojang : commandements et étiquette](annexes/b-glossaire/02-au-dojang-commandements-et-etiquette.md)
+    * [Compter en coréen](annexes/b-glossaire/03-compter-en-coreen.md)
+    * [Grades et titres](annexes/b-glossaire/04-grades-et-titres.md)
+    * [Les armes naturelles : la main et le bras](annexes/b-glossaire/05-les-armes-naturelles-la-main-et-le-bras.md)
+    * [Les armes naturelles : la jambe et le pied](annexes/b-glossaire/06-les-armes-naturelles-la-jambe-et-le-pied.md)
+    * [Les positions (Sogi)](annexes/b-glossaire/07-les-positions-sogi.md)
+    * [Hauteur, côté et direction](annexes/b-glossaire/08-hauteur-cote-et-direction.md)
+    * [Formes et figures](annexes/b-glossaire/09-formes-et-figures.md)
+    * [Les verbes d'action](annexes/b-glossaire/10-les-verbes-d-action.md)
+    * [Les coups de pied les plus courants](annexes/b-glossaire/11-les-coups-de-pied-les-plus-courants.md)
+    * [Les déplacements (Dolgi)](annexes/b-glossaire/12-les-deplacements-dolgi.md)
+    * [Combat, casse et autodéfense](annexes/b-glossaire/13-combat-casse-et-autodefense.md)
+    * [La théorie de la puissance](annexes/b-glossaire/14-la-theorie-de-la-puissance.md)
+    * [Les formes (Tul)](annexes/b-glossaire/15-les-formes-tul.md)
+    * [Notes sur les graphies](annexes/b-glossaire/16-notes-sur-les-graphies.md)
 * **[Annexe C — Analyse statistique des formes](annexes/c-analyse-statistique.md)**
 * **[Annexe D — Bibliographie](annexes/d-bibliographie.md)**
