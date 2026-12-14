@@ -7,6 +7,10 @@ sur GitHub, qui en donne le détail.
 <!-- Fichier généré par scripts/generer-journal.py à chaque publication du
 site : ne pas le modifier à la main. -->
 
+## 2026-12-13
+
+* [#70](https://github.com/yvmori1/La-boite-outils-ITF/pull/70) Formulaires web d'examen de grade (un par grade, adulte et enfant)
+
 ## 2026-11-17
 
 * [#69](https://github.com/yvmori1/La-boite-outils-ITF/pull/69) Journal des modifications (CHANGELOG.md) tenu à jour automatiquement
