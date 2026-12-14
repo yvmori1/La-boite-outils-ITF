@@ -9,6 +9,7 @@ site : ne pas le modifier à la main. -->
 
 ## 2026-12-13
 
+* [#74](https://github.com/yvmori1/La-boite-outils-ITF/pull/74) Sommaire du Manuel aligné sur le menu
 * [#73](https://github.com/yvmori1/La-boite-outils-ITF/pull/73) Sommaire du Manuel : formulaires d'examen
 * [#71](https://github.com/yvmori1/La-boite-outils-ITF/pull/71) Formulaire 3e gup adulte : coups de pied corrigés
 * [#72](https://github.com/yvmori1/La-boite-outils-ITF/pull/72) Formulaires d'examen des ceintures noires (1er au 6e Dan)
