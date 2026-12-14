@@ -9,6 +9,7 @@ site : ne pas le modifier à la main. -->
 
 ## 2026-12-13
 
+* [#73](https://github.com/yvmori1/La-boite-outils-ITF/pull/73) Sommaire du Manuel : formulaires d'examen
 * [#71](https://github.com/yvmori1/La-boite-outils-ITF/pull/71) Formulaire 3e gup adulte : coups de pied corrigés
 * [#72](https://github.com/yvmori1/La-boite-outils-ITF/pull/72) Formulaires d'examen des ceintures noires (1er au 6e Dan)
 * [#70](https://github.com/yvmori1/La-boite-outils-ITF/pull/70) Formulaires web d'examen de grade (un par grade, adulte et enfant)
