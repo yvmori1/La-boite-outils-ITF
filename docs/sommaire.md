@@ -76,6 +76,7 @@ Chaque notion n'apparaît qu'une fois : le crédo, les principes de position, le
     * [Grades Dan : du 1er au 6e Dan](9-progression/ceintures/11_Noire_I.md)
     * [Programme de session](9-progression/programme-session/README.md)
     * [Examens théoriques](9-progression/examens/README.md)
+    * [Formulaires d'examen](9-progression/formulaires-examen/README.md)
     * Se tester : [révision de la partie IX](9-progression/revision.md)
 * **[Annexe A — Lexique trilingue](annexes/a-lexique/README.md)**
     * [A. Termes généraux, dojang et compétition](annexes/a-lexique/a-termes-generaux-dojang-et-competition.md)
