@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Examen 6e grade (gup) – Programme adulte</title>
+<style>:root{--encre:#1d1d1f;--gris:#6b6b70;--ligne:#c9c9cf;--fond:#fff;--accent:#b3261e;--ok:#1b7f3b;--douce:#f5f5f7}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--encre);background:var(--douce)}
+.page{max-width:980px;margin:0 auto;padding:16px}
+.barre{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border-bottom:1px solid var(--ligne);padding:8px 16px}
+.barre a.retour{margin-right:auto;color:var(--gris);text-decoration:none}
+.barre button,.barre select{font:inherit;padding:6px 12px;border:1px solid var(--ligne);border-radius:8px;background:#fff;cursor:pointer}
+.barre button.principal{background:var(--encre);color:#fff;border-color:var(--encre)}
+.etat{font-size:13px;color:var(--gris)}
+header.entete{display:grid;grid-template-columns:1fr auto;gap:16px;background:#fff;border:1px solid var(--ligne);border-radius:10px;padding:16px;margin:12px 0}
+header h1{margin:0;font-size:26px;font-weight:600}
+header h1 small{display:block;font-size:17px;font-weight:400;color:var(--gris)}
+.legende{font-size:13px;line-height:1.35}
+.legende b{display:inline-block;width:1.4em}
+.champs{display:grid;grid-template-columns:1fr 110px;gap:8px 12px;margin-top:12px}
+.champs label{display:flex;flex-direction:column;font-size:12px;color:var(--gris)}
+.champs input{font:inherit;color:var(--encre);border:0;border-bottom:1px solid var(--encre);padding:4px 2px;background:transparent}
+.champs .large{grid-column:1/-1}
+.resultat{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:12px}
+.niveaux{display:flex;gap:12px;margin-top:8px}
+.abcde{display:inline-flex;gap:4px}
+.abcde input{position:absolute;opacity:0;pointer-events:none}
+.abcde label{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--ligne);border-radius:50%;font-weight:700;cursor:pointer;user-select:none}
+.abcde input:checked+label{background:var(--encre);color:#fff;border-color:var(--encre)}
+.abcde input:focus-visible+label{outline:2px solid var(--accent)}
+section.bloc{display:grid;grid-template-columns:1fr 270px;background:#fff;border:1px solid var(--ligne);border-radius:10px;margin:10px 0;overflow:hidden;break-inside:avoid}
+.bloc>.contenu{padding:12px 14px}
+.bloc>.eval{padding:12px 14px;border-left:1px solid var(--ligne);background:#fafafa;display:flex;flex-direction:column;gap:6px}
+.bloc h2{margin:0 0 8px;font-size:17px}
+.bloc .niv{font-size:12px;font-weight:400;color:var(--gris);font-style:italic;margin-left:6px}
+.eval h3{margin:0;font-size:14px;text-align:center}
+.eval .sous{font-size:13px;text-align:center;color:var(--gris)}
+.criteres{display:grid;grid-template-columns:1fr repeat(var(--n,1),34px);gap:4px 6px;align-items:center;font-size:14px}
+.criteres .tete{font-size:11px;font-style:italic;text-align:center}
+.eval .abcde{margin-top:auto;justify-content:center;padding-top:6px}
+.eval textarea{font:inherit;font-size:13px;width:100%;min-height:38px;border:1px solid var(--ligne);border-radius:6px;padding:4px 6px;resize:vertical}
+/* cases à trois états : vide → ✓ → ✗ */
+.case{display:inline-grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--encre);border-radius:4px;background:#fff;font-weight:700;cursor:pointer;padding:0;font-size:16px;line-height:1}
+.case[data-v="1"]::after{content:"✓";color:var(--ok)}
+.case[data-v="2"]::after{content:"✗";color:var(--accent)}
+.techs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tech{border:1px solid var(--ligne);border-radius:8px;padding:8px}
+.tech .nom{font-weight:700;font-style:italic}
+.tech .fr{font-size:13px;color:var(--gris)}
+.puces{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.puce{font:inherit;font-size:12px;border:1px solid var(--ligne);border-radius:999px;padding:2px 8px;background:#fff;cursor:pointer}
+.puce[aria-pressed="true"]{border:2px solid var(--accent);color:var(--accent);font-weight:600}
+.coche{display:inline-flex;gap:6px;align-items:center;font-size:13px;cursor:pointer}
+.coche input{width:18px;height:18px}
+.formes{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.forme{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.forme .nom{font-weight:700;font-style:italic}
+.forme .note{font-size:13px;color:var(--gris);width:100%}
+.forme input[type=text]{font:inherit;border:0;border-bottom:1px solid var(--encre);min-width:160px}
+table.grille{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+.grille th,.grille td{border:1px solid var(--ligne);padding:4px 6px}
+.grille th{font-size:12px;background:#f3f3f5}
+.grille td.c{text-align:center;width:72px}
+.tables{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.desc{font-size:14px;margin:0 0 6px}
+.obj{font-size:14px;margin:0 0 6px}
+ul.liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+ul.liste li{display:flex;gap:8px;align-items:flex-start}
+ul.liste li .case{flex:none;width:22px;height:22px;font-size:14px}
+.do-valeur input{font:inherit;border:0;border-bottom:1px solid var(--encre);min-width:220px}
+.do-texte{font-size:14px;margin:6px 0 0 0;padding-left:18px}
+.casse{display:flex;flex-wrap:wrap;gap:20px}
+.casse .item{font-style:italic}
+.casse .item b{display:block}
+.nb{font-size:12px;font-style:italic;font-weight:600}
+.final{background:#fff;border:1px solid var(--ligne);border-radius:10px;padding:12px 14px;margin:10px 0}
+.final textarea{width:100%;min-height:70px;font:inherit;border:1px solid var(--ligne);border-radius:6px;padding:6px}
+.signatures{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+.signatures div{border-top:1px solid var(--encre);padding-top:4px;font-size:12px;color:var(--gris)}
+.aide{font-size:13px;color:var(--gris);margin:6px 0}
+.attenue{opacity:.35}
+.source{font-size:12px;color:var(--gris);text-align:center;margin:16px 0}
+@media screen and (max-width:720px){section.bloc{grid-template-columns:1fr}.bloc>.eval{border-left:0;border-top:1px solid var(--ligne)}header.entete{grid-template-columns:1fr}}
+@media print{
+  @page{size:letter;margin:10mm}
+  body{background:#fff;font-size:11px}
+  .barre,.aide,.no-print{display:none!important}
+  .page{max-width:none;padding:0}
+  header.entete,section.bloc,.final{border-radius:0;margin:0 0 -1px}
+  header h1{font-size:20px}
+  section.bloc{grid-template-columns:1fr 200px}
+  .bloc>.eval{background:#fff}
+  .case{width:16px;height:16px;font-size:11px;border-width:1px}
+  .abcde label{width:20px;height:20px;font-size:11px}
+  .puce{border-color:transparent;padding:0 4px;font-size:10px}
+  .puce[aria-pressed="true"]{border:1.5px solid #000;color:#000}
+  .tech{padding:4px}
+  .attenue{opacity:1}
+  textarea{border:0!important;resize:none}
+  textarea:placeholder-shown{display:none}
+  .grille th,.grille td{padding:2px 4px}
+  .grille td.c{width:46px}
+}
+</style>
+</head>
+<body>
+<div class="barre">
+  <a class="retour" href="index.html">← Tous les formulaires</a>
+  <span class="etat" id="etat" aria-live="polite"></span>
+  <select id="brouillons" aria-label="Rouvrir un brouillon"></select>
+  <button type="button" id="nouveau">Nouveau candidat</button>
+  <button type="button" id="supprimer">Supprimer le brouillon</button>
+  <button type="button" id="imprimer" class="principal">Imprimer / PDF</button>
+</div>
+<main class="page">
+<header class="entete">
+  <div>
+    <h1>6<sup>e</sup> grade (gup)<small>Programme adulte</small></h1>
+    <div class="champs">
+      <label>Nom<input type="text" data-k="nom" autocomplete="off"></label>
+      <label>Âge<input type="number" min="3" max="99" data-k="age"></label>
+      <label class="large">Instructeur<input type="text" data-k="instructeur"></label>
+      <label class="large">Examinateur<input type="text" data-k="examinateur"></label>
+      <label>Date d'examen<input type="date" data-k="date"></label>
+    </div>
+    <div class="niveaux" id="niveaux"></div>
+    <div class="resultat"><b>Résultat :</b> <span id="resultat"></span>
+      <label class="coche"><input type="checkbox" data-k="reprise"> Reprise</label>
+      <label class="coche"><input type="checkbox" data-k="elite"> Potentiel élite</label>
+    </div>
+  </div>
+  <div class="legende"><b style="width:auto">LÉGENDE</b><br>
+    <b>A</b> Dépasse les exigences<br><b>B</b> Satisfait aux exigences<br><b>C</b> Satisfait avec de l'aide aux exigences<br>
+    <b>D</b> Ne satisfait pas encore aux exigences (reprise)<br><b>E</b> Ne satisfait pas du tout aux exigences (échec)
+  </div>
+</header>
+<p class="aide">Touchez un point à observer pour l'encercler (à corriger). Touchez une case une fois pour ✓, deux fois pour ✗, trois fois pour l'effacer.</p>
+<div id="sections"></div>
+<div class="final">
+  <b>Commentaires généraux</b>
+  <textarea data-k="commentaires" placeholder="Commentaires"></textarea>
+  <div class="signatures"><div>Signature de l'examinateur</div><div>Signature du candidat ou du parent</div></div>
+</div>
+<p class="source">D'après la feuille d'évaluation « 6e grade (gup), Programme adulte ». Les données restent sur cet appareil.</p>
+</main>
+<script>window.FORMULAIRE={"cle":"adulte-6","programme":"adulte","titreCourt":"Examen 6e grade (gup) – Programme adulte","niveaux":null,"sections":[{"type":"tech","titre":"Mouvements de base","eval":{"titre":"Évaluation globale des mouvements de base","c":"BASE"},"items":[{"n":"Bandae dollyo chagi","f":"Coup de pied inverse arrière","r":1,"p":["Amorce","Continuité de la rotation","Trajectoire","Pivot du pied au sol","Hauteur","Angle du pied","Angle du corps","Angle du pied au sol","Jambe tendue","Arme corporelle"]},{"n":"Bandae dollyo chagi","f":"Coup de pied inverse avant","r":1,"p":["Amorce","Trajectoire","Pivot du pied au sol","Hauteur","Angle du pied","Angle du corps","Angle du pied au sol","Jambe tendue","Arme corporelle"]},{"n":"Twimyo dollyo chagi","f":"Coup de pied circulaire sauté (adulte : 13-34 ans)","r":1,"p":["Amorce","Pied d'appel","Amorce du saut","Trajectoire","Arme corporelle","Hauteur","Angle du corps","Retour de la jambe"]}]},{"type":"tul","titre":"Formes (Tul)","eval":{"titre":"Évaluation globale des formes <i>(Tul)</i>","c":"TUL"},"formes":[{"n":"Won-Hyo","r":1},{"n":"Forme au choix de l'examinateur : Chon-Ji, Dan-Gun, Do-San","choix":1}],"items":[{"n":"Niunja so sonkal nopunde anuro taerigi","f":"Position en L coup du tranchant de la main vers l'intérieur","p":["Amorce","Trajectoire","Finition","Longueur","Angle des pieds"]},{"n":"Gojung so kaunde ap jirugi","f":"Position fixe coup de poing","p":["Amorce","Trajectoire","Finition","Longueur","Angle des pieds"]},{"n":"Guburyo junbi sogi","f":"Position d'attente fléchie A","p":["Amorce","Trajectoire","Finition","Angle du pied"]},{"n":"Gunnun so palmok dollimyo makgi","f":"Position de marche blocage circulaire","p":["Amorce","Trajectoire","Finition","Longueur","Largeur"]},{"n":"Niunja so palmok kaunde daebi makgi","f":"Position en L blocage moyen en garde","p":["Amorce","Trajectoire","Finition","Longueur","Angle des pieds"]}]},{"type":"pas","titre":"Combat sur 2 pas","eval":{"titre":"Évaluation globale du combat sur 2 pas <i>(Ibo Matsogi)</i>","c":"PAS"},"p":["Amorce","Trajectoire","Finition","Pos. de marche : longueur / largeur","Pos. en L : longueur / angle des pieds","Déplacement : pied parallèle au sol","Mouvement de vague"]},{"type":"grille","titre":"Combat","obj":"Objectifs d'évaluation : <i>Atteinte des cibles</i>","eval":{"titre":"Évaluation globale du combat <i>(Matsogi)</i>","c":"MAT"},"lignes":["Garde","Coup de pied crocheté arrière","Switch circulaire en reculant","Déplacement pivot arrière","Timing défensif et technique en contre-attaque"]},{"type":"grille","titre":"Autodéfense","eval":{"titre":"Évaluation globale de l'autodéfense <i>(Hoshinsoul)</i>","c":"MAT"},"lignes":["Position de protection","Distance de protection","Défense sur coup de poing au visage (bras arrière)","Défense sur coup de pied circulaire au corps","Utilisation du blocage moyen en position de garde","Utilisation du blocage circulaire"]},{"type":"liste","titre":"Théorie","eval":{"titre":"Évaluation globale de la théorie","sous":"Exactitude des réponses"},"items":["Signification de la ceinture verte","Utilité et/ou mécanisme des techniques relatives à Won-Hyo","Définition de Won-Hyo et le nombre de mouvements"]},{"type":"do"},{"type":"liste","titre":"Étiquette","eval":{"titre":"Évaluation globale de l'étiquette"},"items":["ET_DOBOK","ET_COMM","ET_MAINTIEN","ET_ATTITUDE","<i>Comportement</i> : (1) en dehors du <i>dojang</i> lors de la rencontre d'un instructeur ou d'un maître ; (2) distinction des degrés selon la couleur des cravates"]}]};</script>
+<script>/* Formulaire d'examen interactif : rendu, sauvegarde locale, impression. */
+(function () {
+  "use strict";
+  var F = window.FORMULAIRE; // { cle, programme, grade, sous, niveaux, sections }
+  var C = {
+    BASE: ["Technique", "Puissance", "Équilibre", "Contrôle / respiration"],
+    TUL: ["Technique", "Mouvement de vague", "Puissance", "Équilibre", "Contrôle / respiration", "Rythme", "Schéma"],
+    PAS: ["Technique", "Mouvement de vague", "Puissance", "Équilibre", "Contrôle / respiration", "Synchronisme", "Distance", "Précision"],
+    PAS1: ["Technique", "Mouvement de vague", "Puissance", "Équilibre", "Contrôle / respiration", "Synchronisme / vitesse de réaction", "Distance", "Précision"],
+    MAT: ["Technique", "Vitesse", "Précision", "Distance", "Contrôle / respiration"],
+    MATE: ["Technique", "Vitesse", "Précision", "Portée de frappe", "Contrôle / respiration"],
+    MAT2: ["Vitesse", "Précision", "Distance", "Puissance", "Enchaînement", "Stratégie / efficacité"],
+    CASSE: ["Distance <i>(préparation au cassage)</i>", "Technique <i>(amorce – trajectoire – impact)</i>", "Puissance <i>(masse × vitesse × vitesse)</i>", "Précision", "Équilibre <i>(revenir à la position de départ)</i>"]
+  };
+  var PTS_PAS = ["Amorce", "Trajectoire", "Finition", "Pos. de marche : longueur / largeur", "Déplacement : pied parallèle au sol", "Mouvement de vague"];
+  var ET = {
+    ET_DOBOK: "<i>Dobok</i> : propreté de l'uniforme ; ceinture bien attachée",
+    ET_COMM: "<i>Communication</i> : salut (tronc à 15° d'inclinaison ; prononciation de « taekwon ») ; répondre aux questions de manière claire et courtoise",
+    ET_MAINTIEN: "<i>Maintien</i> : position repos (sans bouger) ; ne pas tourner le dos",
+    ET_ATTITUDE: "<i>Attitude</i> : respect, honnêteté, calme, patience, détermination, disponibilité"
+  };
+  var CASSE_NB = "N.B. Pour les hommes de moins de 125 lb et les 35 ans et plus, les critères de référence « F » sont appliqués.";
+
+  var uid = 0;
+  function id(prefixe) { uid += 1; return prefixe + uid; }
+  function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function texte(html) { var d = document.createElement("div"); d.innerHTML = html; return d.textContent; }
+
+  function abcde(nom) {
+    return '<span class="abcde" role="radiogroup" aria-label="Cote">' + "ABCDE".split("").map(function (l) {
+      var i = id("r");
+      return '<input type="radio" id="' + i + '" name="' + nom + '" value="' + l + '" data-k="' + nom + '"><label for="' + i + '">' + l + "</label>";
+    }).join("") + "</span>";
+  }
+  function caseTri(k, etiquette) { return '<button type="button" class="case" data-k="' + k + '" data-v="0" aria-label="' + esc(etiquette) + '"></button>'; }
+  function coche(k, etiquette) { return '<label class="coche"><input type="checkbox" data-k="' + k + '"> ' + etiquette + "</label>"; }
+
+  function evaluation(s, k) {
+    var e = s.eval || {}, crit = e.c ? C[e.c] : null, cols = e.cols || [""];
+    var h = '<div class="eval"><h3>' + e.titre + "</h3>";
+    if (e.sous) h += '<div class="sous">' + e.sous + "</div>";
+    if (crit) {
+      h += '<div class="criteres" style="--n:' + cols.length + '">';
+      if (cols.length > 1 || cols[0]) h += "<span></span>" + cols.map(function (c) { return '<span class="tete">' + c + "</span>"; }).join("");
+      crit.forEach(function (c, i) {
+        h += "<span>" + c + "</span>" + cols.map(function (col, j) { return caseTri(k + ".e" + i + "." + j, texte(c) + (col ? " – " + col : "")); }).join("");
+      });
+      h += "</div>";
+    }
+    h += '<textarea data-k="' + k + '.note" placeholder="Notes"></textarea>';
+    h += abcde(k + ".cote") + "</div>";
+    return h;
+  }
+
+  function puces(k, liste) {
+    if (!liste || !liste.length) return "";
+    return '<div class="puces">' + liste.map(function (p, i) {
+      return '<button type="button" class="puce" aria-pressed="false" data-k="' + k + ".p" + i + '">' + p + "</button>";
+    }).join("") + "</div>";
+  }
+  function niv(o) { return o.niv ? ' data-niv="' + esc(o.niv) + '"' : ""; }
+  function nivTag(o) { return o.niv ? '<span class="niv">(' + o.niv + ")</span>" : ""; }
+
+  function techs(items, k) {
+    return '<div class="techs">' + items.map(function (t, i) {
+      var kk = k + ".t" + i;
+      return '<div class="tech"' + niv(t) + '><div class="nom">' + t.n + nivTag(t) + '</div><div class="fr">' + t.f + "</div>" +
+        puces(kk, t.p) + (t.r ? coche(kk + ".reprise", "Reprise") : "") + "</div>";
+    }).join("") + "</div>";
+  }
+
+  function tablePas(points, k) {
+    if (points === "PAS" || !points) points = PTS_PAS;
+    return '<table class="grille"><thead><tr><th>Attaque</th><th>Points à observer</th><th>Défense</th></tr></thead><tbody>' +
+      points.map(function (p, i) {
+        var lib = p === "POSITIONS"
+          ? 'Positions : <input type="text" data-k="' + k + '.positions" aria-label="Positions" style="width:9em;border:0;border-bottom:1px solid #000;font:inherit"><br>Longueur / largeur / angle des pieds'
+          : p;
+        var t = texte(lib);
+        return '<tr><td class="c">' + caseTri(k + ".a" + i, "Attaque – " + t) + "</td><td>" + lib + '</td><td class="c">' + caseTri(k + ".d" + i, "Défense – " + t) + "</td></tr>";
+      }).join("") + "</tbody></table>";
+  }
+
+  var rendus = {
+    tech: function (s, k) { return techs(s.items, k); },
+    tul: function (s, k) {
+      var h = '<div class="formes">' + s.formes.map(function (f, i) {
+        var kk = k + ".f" + i;
+        if (f.choix) return '<div class="forme"' + niv(f) + "><span>" + f.n + '</span><label>Forme choisie : <input type="text" data-k="' + kk + '.choix"></label>' + coche(kk + ".reprise", "Reprise") + "</div>";
+        return '<div class="forme"' + niv(f) + '><span class="nom">' + f.n + "</span>" + nivTag(f) + (f.r ? coche(kk + ".reprise", "Reprise") : "") +
+          (f.note ? '<span class="note">' + f.note + "</span>" : "") + "</div>";
+      }).join("") + "</div>";
+      return h + '<p class="aide">Techniques à observer dans la forme :</p>' + techs(s.items, k);
+    },
+    pas: function (s, k) {
+      var h = s.desc ? '<p class="desc">' + s.desc + "</p>" : "";
+      if (s.tables) return h + '<div class="tables">' + s.tables.map(function (t, i) { return "<div><b>" + t.titre + "</b>" + tablePas(t.p, k + ".x" + i) + "</div>"; }).join("") + "</div>";
+      return h + tablePas(s.p, k);
+    },
+    grille: function (s, k) {
+      var h = s.obj ? '<p class="obj">' + s.obj + "</p>" : "";
+      return h + '<table class="grille"><thead><tr><th>Technique</th><th>Amorce</th><th>Trajectoire</th><th>Finition</th></tr></thead><tbody>' +
+        s.lignes.map(function (l, i) {
+          return "<tr><td>" + l + "</td>" + ["Amorce", "Trajectoire", "Finition"].map(function (c, j) {
+            return '<td class="c">' + caseTri(k + ".g" + i + "." + j, l + " – " + c) + "</td>";
+          }).join("") + "</tr>";
+        }).join("") + "</tbody></table>";
+    },
+    liste: function (s, k) {
+      return '<ul class="liste">' + s.items.map(function (t, i) {
+        var lib = ET[t] || t;
+        return "<li>" + caseTri(k + ".l" + i, texte(lib)) + "<span>" + lib + "</span></li>";
+      }).join("") + "</ul>";
+    },
+    "do": function (s, k) {
+      return '<label class="do-valeur">Valeur abordée : <input type="text" data-k="' + k + '.valeur"></label>' +
+        '<ul class="liste" style="margin-top:8px"><li>' + caseTri(k + ".l0", "Définition de cette valeur") + "<span>Définition de cette valeur</span></li>" +
+        ["Exemple de cette valeur", "Exemple d'un manque de cette valeur", "Avantages de cultiver cette valeur"].map(function (t, i) {
+          return "<li>" + caseTri(k + ".l" + (i + 1), t) + "<span>" + t + " : a) à l'intérieur du Taekwon-Do ; b) à l'extérieur du Taekwon-Do</span></li>";
+        }).join("") + "</ul>";
+    },
+    casse: function (s, k) {
+      var nb = s.nb === "CASSE_NB" ? CASSE_NB : s.nb;
+      return '<p class="nb">' + nb + '</p><div class="casse">' + s.items.map(function (it) {
+        return '<div class="item"><b>' + it.n + "</b>Référence : " + it.ref + "</div>";
+      }).join("") + "</div>";
+    }
+  };
+
+  var titres = { "do": "Le « Do »", casse: "Cassage" };
+  var defauts = { "do": { titre: "Évaluation globale de la théorie en lien avec le « Do »" } };
+
+  function construire() {
+    var h = "";
+    F.sections.forEach(function (s, i) {
+      var k = "s" + i;
+      if (!s.eval && defauts[s.type]) s.eval = defauts[s.type];
+      h += '<section class="bloc"' + niv(s) + '><div class="contenu"><h2>' + (s.titre || titres[s.type]) + nivTag(s) + "</h2>" +
+        rendus[s.type](s, k) + "</div>" + evaluation(s, k) + "</section>";
+    });
+    document.getElementById("sections").innerHTML = h;
+    if (F.niveaux) {
+      document.getElementById("niveaux").innerHTML = "Niveau : " + F.niveaux.map(function (n) {
+        var i = id("n");
+        return '<label class="coche"><input type="radio" name="niveau" id="' + i + '" value="' + esc(n) + '" data-k="niveau"> ' + n + "</label>";
+      }).join("");
+    }
+    document.getElementById("resultat").innerHTML = abcde("resultat");
+  }
+
+  /* ---------- état et sauvegarde locale ---------- */
+  var CLE = "examen-itf:" + F.cle;
+  function lireTout() { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } }
+  function ecrireTout(o) { try { localStorage.setItem(CLE, JSON.stringify(o)); return true; } catch (e) { return false; } }
+
+  function etat() {
+    var o = {};
+    document.querySelectorAll("[data-k]").forEach(function (el) {
+      var k = el.getAttribute("data-k");
+      if (el.classList.contains("case")) { if (el.dataset.v !== "0") o[k] = +el.dataset.v; }
+      else if (el.classList.contains("puce")) { if (el.getAttribute("aria-pressed") === "true") o[k] = 1; }
+      else if (el.type === "radio") { if (el.checked) o[k] = el.value; }
+      else if (el.type === "checkbox") { if (el.checked) o[k] = 1; }
+      else if (el.value) o[k] = el.value;
+    });
+    return o;
+  }
+  function appliquer(o) {
+    o = o || {};
+    document.querySelectorAll("[data-k]").forEach(function (el) {
+      var k = el.getAttribute("data-k"), v = o[k];
+      if (el.classList.contains("case")) el.dataset.v = String(v || 0);
+      else if (el.classList.contains("puce")) el.setAttribute("aria-pressed", v ? "true" : "false");
+      else if (el.type === "radio") el.checked = v === el.value;
+      else if (el.type === "checkbox") el.checked = !!v;
+      else el.value = v || "";
+    });
+    majNiveau();
+  }
+
+  var courant = null; // identifiant du brouillon ouvert
+  function nomCandidat() { var v = document.querySelector('[data-k="nom"]').value.trim(); return v || "(sans nom)"; }
+  function sauver() {
+    var tout = lireTout(), e = etat();
+    if (!courant) courant = "b" + Date.now();
+    tout[courant] = { nom: nomCandidat(), maj: new Date().toISOString(), etat: e };
+    var ok = ecrireTout(tout);
+    document.getElementById("etat").textContent = ok ? "Brouillon enregistré sur cet appareil à " + new Date().toLocaleTimeString("fr-CA", { hour: "2-digit", minute: "2-digit" }) : "Sauvegarde impossible (stockage du navigateur indisponible)";
+    listeBrouillons();
+  }
+  var minuterie;
+  function plusTard() { clearTimeout(minuterie); minuterie = setTimeout(sauver, 400); }
+
+  function listeBrouillons() {
+    var sel = document.getElementById("brouillons"), tout = lireTout();
+    var ids = Object.keys(tout).sort(function (a, b) { return tout[b].maj < tout[a].maj ? -1 : 1; });
+    sel.innerHTML = '<option value="">Brouillons (' + ids.length + ")</option>" + ids.map(function (i) {
+      var d = new Date(tout[i].maj);
+      return '<option value="' + i + '"' + (i === courant ? " selected" : "") + ">" + esc(tout[i].nom) + " – " + d.toLocaleDateString("fr-CA") + "</option>";
+    }).join("");
+  }
+  function nouveau() {
+    courant = null; appliquer({});
+    var d = document.querySelector('[data-k="date"]'); d.value = new Date().toISOString().slice(0, 10);
+    document.getElementById("etat").textContent = "Nouveau formulaire";
+    listeBrouillons(); window.scrollTo(0, 0);
+  }
+
+  function majNiveau() {
+    if (!F.niveaux) return;
+    var n = document.querySelector('input[name="niveau"]:checked');
+    document.querySelectorAll("[data-niv]").forEach(function (el) {
+      el.classList.toggle("attenue", !!n && el.getAttribute("data-niv") !== n.value);
+    });
+  }
+
+  function brancher() {
+    document.addEventListener("click", function (ev) {
+      var c = ev.target.closest(".case");
+      if (c) { c.dataset.v = String((+c.dataset.v + 1) % 3); plusTard(); return; }
+      var p = ev.target.closest(".puce");
+      if (p) { p.setAttribute("aria-pressed", p.getAttribute("aria-pressed") === "true" ? "false" : "true"); plusTard(); }
+    });
+    document.addEventListener("input", function (ev) { if (ev.target.name === "niveau") majNiveau(); plusTard(); });
+    document.addEventListener("change", function (ev) { if (ev.target.name === "niveau") majNiveau(); plusTard(); });
+    document.getElementById("imprimer").addEventListener("click", function () { sauver(); window.print(); });
+    document.getElementById("nouveau").addEventListener("click", function () { if (confirm("Commencer un nouveau formulaire ? Le brouillon actuel reste enregistré.")) nouveau(); });
+    document.getElementById("supprimer").addEventListener("click", function () {
+      if (!courant) return;
+      if (!confirm("Supprimer définitivement le brouillon de « " + nomCandidat() + " » de cet appareil ?")) return;
+      var tout = lireTout(); delete tout[courant]; ecrireTout(tout); nouveau();
+    });
+    document.getElementById("brouillons").addEventListener("change", function (ev) {
+      var i = ev.target.value; if (!i) return;
+      var tout = lireTout(); courant = i; appliquer(tout[i].etat);
+      document.getElementById("etat").textContent = "Brouillon de « " + tout[i].nom + " » rouvert";
+    });
+    window.addEventListener("beforeprint", function () {
+      document.title = (F.titreCourt + " – " + nomCandidat()).replace(/[\\/:*?"<>|]/g, "-");
+    });
+  }
+
+  construire();
+  brancher();
+  nouveau();
+  document.getElementById("etat").textContent = "Les réponses sont enregistrées automatiquement sur cet appareil.";
+})();
+</script>
+</body>
+</html>
