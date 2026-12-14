@@ -169,8 +169,8 @@ A.adulte = [
 ]},
 { id: "3", grade: "3<sup>e</sup> grade (gup)", sous: "Programme adulte", sections: [
   { type: "tech", titre: "Mouvements de base", eval: { titre: "Évaluation globale des mouvements de base", c: "BASE" }, items: [
-    { n: "Twimyo dolmyo chagi", f: "Coup de pied de côté arrière sauté", r: 1, p: ["Amorce du saut", "Rotation du tronc", "Trajectoire", "Angle du corps", "Hauteur", "Arme corporelle", "Angle du pied", "Retour de la jambe"] },
-    { n: "Twimyo dolmyo chagi", f: "Coup de pied de côté arrière sauté", r: 1, p: ["Amorce du saut", "Rotation du tronc", "Trajectoire", "Angle du corps", "Hauteur", "Arme corporelle", "Angle du pied", "Retour de la jambe"] },
+    { n: "Twimyo dwitcha milgi", f: "Coup de pied arrière sauté", r: 1, p: ["Amorce du saut", "Rotation du tronc", "Trajectoire", "Angle du corps", "Hauteur", "Arme corporelle", "Angle du pied", "Retour de la jambe"] },
+    { n: "Dwitcha jirugi", f: "Coup de pied de côté arrière", r: 1, p: ["Amorce", "Trajectoire", "Continuité de la rotation", "Pivot du pied au sol", "Hauteur", "Angle du pied", "Angle du corps", "Angle du pied au sol", "Arme corporelle", "Retour de la jambe"] },
     { n: "Yonso chagi", f: "Coup de pied consécutif : enchaînement de deux techniques au choix de l'examinateur", r: 1, p: ["Amorce", "Jambe groupée", "Trajectoire", "Pivot du pied au sol", "Rotation du tronc", "Hauteur", "Arme corporelle", "Angle du corps", "Retour de la jambe"] } ] },
   { type: "tul", titre: "Formes (Tul)", eval: { titre: "Évaluation globale des formes <i>(Tul)</i>", c: "TUL" }, formes: [
     { n: "Toi-Gye", r: 1, note: "# 3 = mouvement lent ; # 6 = mouvement lent ; # 7-8 = mouvement continu ; # 12 = mouvement lent" }, { n: "Forme au choix de l'examinateur : Chon-Ji, Dan-Gun, Do-San, Won-Hyo, Yul-Gok, Joong-Gun", choix: 1 } ], items: [

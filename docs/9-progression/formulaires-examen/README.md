@@ -1,6 +1,6 @@
 # Formulaires d'examen de grade
 
-Un formulaire par grade, à remplir sur tablette ou ordinateur pendant l'examen pratique. Chacun reprend les sections de la feuille d'évaluation : mouvements de base, formes, combats, autodéfense, cassage, théorie, le « Do » et étiquette, avec la cote A à E de chaque section.
+Un formulaire par grade, des Gup au 6e Dan, à remplir sur tablette ou ordinateur pendant l'examen pratique. Chacun reprend les sections de la feuille d'évaluation : mouvements de base, formes, combats, autodéfense, cassage, théorie, le « Do » et étiquette, avec la cote A à E de chaque section.
 
 - **Remplir** : touchez un point à observer pour l'encercler (à corriger) ; touchez une case une fois pour ✓, deux fois pour ✗, une troisième fois pour l'effacer.
 - **Enregistrer** : tout est enregistré automatiquement **sur l'appareil**, rien n'est envoyé. Le menu « Brouillons » rouvre un candidat déjà évalué ; « Nouveau candidat » commence une feuille vierge.
@@ -20,5 +20,18 @@ Un formulaire par grade, à remplir sur tablette ou ordinateur pendant l'examen 
 | [2e grade (gup)](adulte-2.html) | [2e grade (gup)](enfant-2.html) |
 | [1er grade (gup) — Rouge I](adulte-1.html) | [1er grade (gup) — Rouge I](enfant-1.html) |
 |  | [1er grade (gup) — Rouge II](enfant-1-ii.html) |
+
+## Ceintures noires
+
+Il n'existe pas de feuille d'évaluation officielle pour les Dan : ces formulaires reprennent la présentation des feuilles Gup et les exigences des [fiches de grade](../ceintures/README.md). Comme pour les Gup, le formulaire d'un degré sert à l'examen passé pour obtenir le degré suivant.
+
+| Formulaire | Examen pour |
+| --- | --- |
+| [1er degré (Dan)](noire-1.html) | 2e Dan |
+| [2e degré (Dan)](noire-2.html) | 3e Dan |
+| [3e degré (Dan)](noire-3.html) | 4e Dan (Sabum) |
+| [4e degré (Dan)](noire-4.html) | 5e Dan |
+| [5e degré (Dan)](noire-5.html) | 6e Dan |
+| [6e degré (Dan)](noire-6.html) | 7e Dan (Maître) |
 
 Les examens écrits sont dans [Examens théoriques](../examens/README.md).
