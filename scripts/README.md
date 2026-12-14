@@ -215,7 +215,7 @@ l'application sont comptés à part, par GoatCounter
 ### formulaires-examen/ — formulaires d'examen de grade
 
 Contenu des feuilles d'évaluation Taekwon-Do ITF Québec (programmes adulte et
-enfant) transcrit dans `data-adultes.js` et `data-enfants.js` ; `formulaire.js`
+enfant) transcrit dans `data-adultes.js` et `data-enfants.js`, ceintures noires (1er au 6e Dan, sans feuille officielle, d'après les fiches de grade) dans `data-noires.js` ; `formulaire.js`
 et `gabarit.css` font le rendu, la sauvegarde sur l'appareil et l'impression.
 Pour corriger un intitulé, modifier les données puis régénérer :
 

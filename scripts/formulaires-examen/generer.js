@@ -12,6 +12,7 @@ const sortie = path.resolve(args.find((a) => !a.startsWith("--")) || path.join(i
 global.window = {};
 require(path.join(ici, "data-adultes.js"));
 require(path.join(ici, "data-enfants.js"));
+require(path.join(ici, "data-noires.js"));
 const X = window.EXAMENS;
 const css = fs.readFileSync(path.join(ici, "gabarit.css"), "utf8");
 const js = fs.readFileSync(path.join(ici, "formulaire.js"), "utf8");
@@ -91,7 +92,7 @@ function page(prog, g) {
   <textarea data-k="commentaires" placeholder="Commentaires"></textarea>
   <div class="signatures"><div>Signature de l'examinateur</div><div>Signature du candidat ou du parent</div></div>
 </div>
-<p class="source">D'après la feuille d'évaluation « ${esc(sansBalises(g.grade))}, ${esc(sansBalises(g.sous))} ». Les données restent sur cet appareil.</p>
+<p class="source">${prog === "noire" ? "Établi d'après la fiche du grade de La boîte à outils ITF (pas de feuille d'évaluation officielle)." : `D'après la feuille d'évaluation « ${esc(sansBalises(g.grade))}, ${esc(sansBalises(g.sous))} ».`} Les données restent sur cet appareil.</p>
 </main>
 <script>window.FORMULAIRE=${JSON.stringify(F)};</script>
 <script>${js}</script>
@@ -126,7 +127,7 @@ ${lien("enfant")}
 
 fs.mkdirSync(sortie, { recursive: true });
 let n = 0;
-for (const prog of ["adulte", "enfant"]) {
+for (const prog of ["adulte", "enfant", "noire"]) {
   for (const g of X[prog]) { fs.writeFileSync(path.join(sortie, fichier(prog, g)), page(prog, g)); n++; }
 }
 if (avecIndex) fs.writeFileSync(path.join(sortie, "index.html"), index());

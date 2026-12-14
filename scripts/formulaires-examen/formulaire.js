@@ -48,7 +48,8 @@
       h += "</div>";
     }
     h += '<textarea data-k="' + k + '.note" placeholder="Notes"></textarea>';
-    h += abcde(k + ".cote") + "</div>";
+    if (!e.sansCote) h += abcde(k + ".cote");
+    h += "</div>";
     return h;
   }
 
@@ -90,6 +91,7 @@
         return '<div class="forme"' + niv(f) + '><span class="nom">' + f.n + "</span>" + nivTag(f) + (f.r ? coche(kk + ".reprise", "Reprise") : "") +
           (f.note ? '<span class="note">' + f.note + "</span>" : "") + "</div>";
       }).join("") + "</div>";
+      if (!s.items || !s.items.length) return h;
       return h + '<p class="aide">Techniques à observer dans la forme :</p>' + techs(s.items, k);
     },
     pas: function (s, k) {
@@ -109,6 +111,7 @@
     liste: function (s, k) {
       return '<ul class="liste">' + s.items.map(function (t, i) {
         var lib = ET[t] || t;
+        if (t.indexOf("INPUT:") === 0) return '<li><label class="do-valeur">' + t.slice(6) + ' : <input type="text" data-k="' + k + ".l" + i + '"></label></li>';
         return "<li>" + caseTri(k + ".l" + i, texte(lib)) + "<span>" + lib + "</span></li>";
       }).join("") + "</ul>";
     },
@@ -121,8 +124,10 @@
     },
     casse: function (s, k) {
       var nb = s.nb === "CASSE_NB" ? CASSE_NB : s.nb;
-      return '<p class="nb">' + nb + '</p><div class="casse">' + s.items.map(function (it) {
-        return '<div class="item"><b>' + it.n + "</b>Référence : " + it.ref + "</div>";
+      return '<p class="nb">' + nb + '</p><div class="casse">' + s.items.map(function (it, ii) {
+        var champs = "";
+        for (var j = 0; j < (it.champs || 0); j++) champs += '<label class="do-valeur" style="display:block">' + (j + 1) + '. <input type="text" data-k="' + k + ".c" + ii + "." + j + '"> ' + caseTri(k + ".cr" + ii + "." + j, it.n + " " + (j + 1)) + "</label>";
+        return '<div class="item"><b>' + it.n + "</b>Référence : " + it.ref + champs + "</div>";
       }).join("") + "</div>";
     }
   };
