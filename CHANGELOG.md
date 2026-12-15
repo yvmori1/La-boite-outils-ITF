@@ -7,6 +7,10 @@ sur GitHub, qui en donne le détail.
 <!-- Fichier généré par scripts/generer-journal.py à chaque publication du
 site : ne pas le modifier à la main. -->
 
+## 2026-12-15
+
+* [#75](https://github.com/yvmori1/La-boite-outils-ITF/pull/75) Combats arrangés : vidéo YouTube de chaque combat (#1 à #17)
+
 ## 2026-12-13
 
 * [#74](https://github.com/yvmori1/La-boite-outils-ITF/pull/74) Sommaire du Manuel aligné sur le menu
