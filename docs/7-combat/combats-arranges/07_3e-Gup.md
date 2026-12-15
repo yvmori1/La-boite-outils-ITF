@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #12 — 1 pas de *Toi-Gye*
 
+Vidéo : [Combat arrangé #12 sur YouTube](https://www.youtube.com/watch?v=MCBFGQ5BU4g)
+
 | Étape | Technique |
 | :--- | :--- |
 | Attaque | [Coup de poing direct au niveau haut en position de marche](../../5-repertoire-technique/combinees/Gunnun-So-Nopunde-Jirugi.md) |
@@ -13,6 +15,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | Déplacer la jambe avant à l'intérieur de l'attaquant avec un pic de main angulaire haut en position de marche |
 
 ## Combat arrangé #13 — 1 pas de *Toi-Gye*
+
+Vidéo : [Combat arrangé #13 sur YouTube](https://www.youtube.com/watch?v=YGc2TI7O1rE)
 
 | Étape | Technique |
 | :--- | :--- |

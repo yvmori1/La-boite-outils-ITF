@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #16 — 1 pas de *Choong-Moo*
 
+Vidéo : [Combat arrangé #16 sur YouTube](https://www.youtube.com/watch?v=w5xKdKfWSCE)
+
 | Étape | Technique |
 | :--- | :--- |
 | Attaque | [Coup du tranchant inversé au niveau haut en position de marche](../../5-repertoire-technique/combinees/Gunnun-So-Sonkal-Dung-Nopunde-Bandae-Ap-Taerigi.md) |
@@ -13,6 +15,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | [Coup de pied de côté sauté au niveau haut](../../5-repertoire-technique/chagi/twimyo-yopcha-jirugi.md), puis double blocage moyen mains ouvertes en position en L |
 
 ## Combat arrangé #17 — 1 pas de *Choong-Moo*
+
+Vidéo : [Combat arrangé #17 sur YouTube](https://www.youtube.com/watch?v=eHOL3HX7v1Q)
 
 | Étape | Technique |
 | :--- | :--- |
