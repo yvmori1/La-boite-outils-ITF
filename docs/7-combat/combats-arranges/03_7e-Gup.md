@@ -8,6 +8,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #4 — 3 pas de *Do-San*
 
+Vidéo : [Combat arrangé #4 sur YouTube](https://www.youtube.com/watch?v=SdJyxp8wY8M)
+
 | Étape | Technique |
 | :--- | :--- |
 | Distance | Placer le pied droit en position de marche, à côté du partenaire |
@@ -17,6 +19,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | [Coup de poing opposé au niveau moyen en position de marche](../../5-repertoire-technique/combinees/Gunnun-So-Kaunde-Bandae-Jirugi.md) |
 
 ## Combat arrangé #5 — 2 pas de *Do-San*
+
+Vidéo : [Combat arrangé #5 sur YouTube](https://www.youtube.com/watch?v=cUtWEIU19FQ)
 
 | Étape | Technique |
 | :--- | :--- |

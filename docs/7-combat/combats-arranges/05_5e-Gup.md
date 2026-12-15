@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #8 — 2 pas de *Yul-Gok*
 
+Vidéo : [Combat arrangé #8 sur YouTube](https://www.youtube.com/watch?v=WqC88iPCkdQ)
+
 | Étape | Technique |
 | :--- | :--- |
 | Préparation | [Position en L, double blocage mains fermées](../../5-repertoire-technique/combinees/Niunja-So-Palmok-Kaunde-Daebi-Makgi.md) |
@@ -16,6 +18,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | Avancer avec un [coup de coude opposé en position de marche](../../5-repertoire-technique/combinees/Gunnun-So-Ap-Palkup-Bandae-Taerigi.md) |
 
 ## Combat arrangé #9 — 1 pas de *Yul-Gok*
+
+Vidéo : [Combat arrangé #9 sur YouTube](https://www.youtube.com/watch?v=wFoDY72x8bY)
 
 | Étape | Technique |
 | :--- | :--- |

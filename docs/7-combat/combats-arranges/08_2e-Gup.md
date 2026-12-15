@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #14 — 1 pas de *Hwa-Rang*
 
+Vidéo : [Combat arrangé #14 sur YouTube](https://www.youtube.com/watch?v=FfSZRswp6s4)
+
 | Étape | Technique |
 | :--- | :--- |
 | Attaque | Coup de pied avant bas en position de marche |
@@ -13,6 +15,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | Ramener la jambe avant vers l'arrière, puis revenir en glissant à l'intérieur de l'attaquant avec un [coup de coude en position en L](../../5-repertoire-technique/combinees/Niunja-So-Yop-Palkup-Tulgi.md) |
 
 ## Combat arrangé #15 — 1 pas de *Hwa-Rang*
+
+Vidéo : [Combat arrangé #15 sur YouTube](https://www.youtube.com/watch?v=YSIgv_3edeo)
 
 | Étape | Technique |
 | :--- | :--- |

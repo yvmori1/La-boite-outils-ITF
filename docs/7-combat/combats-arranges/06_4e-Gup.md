@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #10 — 1 pas de *Joong-Gun*
 
+Vidéo : [Combat arrangé #10 sur YouTube](https://www.youtube.com/watch?v=lq6BNsxYN6I)
+
 | Étape | Technique |
 | :--- | :--- |
 | Attaque | Coup de poing direct au niveau bas en [position en L](../../4-positions/fiches/Niunja-Sogi.md) |
@@ -13,6 +15,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | [Coup de pied avant au niveau moyen](../../5-repertoire-technique/combinees/Kaunde-Apcha-Busigi.md), puis double blocage moyen mains ouvertes en [position arrière rapprochée](../../4-positions/fiches/Dwitbal-Sogi.md) |
 
 ## Combat arrangé #11 — 1 pas de *Joong-Gun*
+
+Vidéo : [Combat arrangé #11 sur YouTube](https://www.youtube.com/watch?v=arHSBgl_pEY)
 
 | Étape | Technique |
 | :--- | :--- |

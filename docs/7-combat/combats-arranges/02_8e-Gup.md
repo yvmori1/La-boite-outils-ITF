@@ -6,6 +6,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #2 — 3 pas de *Dan-Gun*
 
+Vidéo : [Combat arrangé #2 sur YouTube](https://www.youtube.com/watch?v=vFVp6JHxa9U)
+
 | Étape | Technique |
 | :--- | :--- |
 | Distance | Déplacer le pied droit en [position en L](../../4-positions/fiches/Niunja-Sogi.md), entre les jambes du partenaire |
@@ -15,6 +17,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | [Coup de pied avant](../../5-repertoire-technique/combinees/Kaunde-Apcha-Busigi.md) de la jambe avant au niveau des côtes, puis retomber en position en L en double blocage moyen mains ouvertes |
 
 ## Combat arrangé #3 — 3 pas de *Dan-Gun*
+
+Vidéo : [Combat arrangé #3 sur YouTube](https://www.youtube.com/watch?v=BiNGzHJvV0c)
 
 | Étape | Technique |
 | :--- | :--- |

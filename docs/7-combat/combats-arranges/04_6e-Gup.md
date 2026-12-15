@@ -8,6 +8,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 
 ## Combat arrangé #6 — 2 pas de *Won-Hyo*
 
+Vidéo : [Combat arrangé #6 sur YouTube](https://www.youtube.com/watch?v=d71-WY1wiug)
+
 | Étape | Technique |
 | :--- | :--- |
 | Préparation | [Position en L, double blocage mains fermées](../../5-repertoire-technique/combinees/Niunja-So-Palmok-Kaunde-Daebi-Makgi.md) |
@@ -18,6 +20,8 @@ Par convention, la première attaque se fait du côté droit ; chaque combat se 
 | Contre-attaque | [Coup de pied circulaire inversé](../../5-repertoire-technique/combinees/Kaunde-Bandae-Dollyo-Chagi.md) de la jambe avant, puis double blocage moyen poings fermés en position en L |
 
 ## Combat arrangé #7 — 1 pas de *Won-Hyo*
+
+Vidéo : [Combat arrangé #7 sur YouTube](https://www.youtube.com/watch?v=wFVy77QtSOo)
 
 | Étape | Technique |
 | :--- | :--- |
